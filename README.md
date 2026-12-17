@@ -48,7 +48,7 @@
 [https://wasmarcade.com/gta3](https://wasmarcade.com/gta3)
 
 ## GTA IV
-[https://wasmarcade.com/gta3](https://wasmarcade.com/gtaiv)
+[https://wasmarcade.com/gta4](https://wasmarcade.com/gta4)
 
 ## Duke Nukem 3D
 [https://digitalcybersoft.github.io/eduke32-wasm/](https://digitalcybersoft.github.io/eduke32-wasm/)
