@@ -1,4 +1,7 @@
 # webassembly games collection
+## 007 Goldeneye
+[https://n64hub.com/goldeneye/](https://n64hub.com/goldeneye/)
+[https://vimm.net/vault/2609](https://vimm.net/vault/2609)
 
 ## RTCW: Return To Castle Wolfeinstein
 [https://wwasm.m-h.org.uk/](https://wwasm.m-h.org.uk/)
