@@ -12,6 +12,9 @@
 ## Diablo1996
 [https://d07riv.github.io/diabloweb/](https://d07riv.github.io/diabloweb/)
 
+## OpenMOHAA
+[https://playmohaa.com/](https://playmohaa.com/)
+
 ## Postal 2
 [https://kahn.lol/gopostal](https://kahn.lol/gopostal)
 
