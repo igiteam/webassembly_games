@@ -9,6 +9,9 @@
 ## Project IGI - I'm Going In
 [https://playigi.com/play](https://playigi.com/play)
 
+## Diablo1996
+[https://d07riv.github.io/diabloweb/](https://d07riv.github.io/diabloweb/)
+
 ## Postal 2
 [https://kahn.lol/gopostal](https://kahn.lol/gopostal)
 
@@ -19,6 +22,8 @@
 [https://lrusso.github.io/Quake3/Quake3.htm?demo&lrusso](https://lrusso.github.io/Quake3/Quake3.htm?demo&lrusso)
 
 ## Arx Fatalis
+[https://wasm.continuation-labs.com/arxdemo/](https://wasm.continuation-labs.com/arxdemo/)
+
 [https://rgc.zone/ports/arxweb/index.html](https://rgc.zone/ports/arxweb/index.html)
 
 ## Doom 3
@@ -26,6 +31,9 @@
 
 ## Deus Ex 2000
 [https://jarmitage99.itch.io/opende](https://jarmitage99.itch.io/opende)
+
+## Jedi Knight Jedi Outcast
+[https://jk2web.netlify.app](https://jk2web.netlify.app)
 
 ## Jedi Knight Dark Forces II
 [https://maxthomas.dev/openjkdf2/](https://maxthomas.dev/openjkdf2/)
