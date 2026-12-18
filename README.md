@@ -53,6 +53,9 @@
 ## GTA IV
 [https://wasmarcade.com/gta4](https://wasmarcade.com/gta4)
 
+## QuakeIV
+[https://www.darkmatter-quake.com/](https://www.darkmatter-quake.com/)
+
 ## Duke Nukem 3D
 [https://digitalcybersoft.github.io/eduke32-wasm/](https://digitalcybersoft.github.io/eduke32-wasm/)
 
